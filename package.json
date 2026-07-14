@@ -16,8 +16,8 @@
     "compile-2nd-gen": "pnpm --recursive --filter  \"./Node/**\" run compile "
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
-    "pnpm": "^9.15.4",
+    "eslint": "^10.7.0",
+    "pnpm": "^10.34.4",
     "typescript": "^5.0.4"
   },
   "engines": {
